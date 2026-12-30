@@ -474,7 +474,7 @@ body {
 .polaroid-item {
   position: relative;
   z-index: 2;
-  width: min(275px, 78vw);
+  width: min(295px, 84vw);
   background: var(--ivory-mist);
   border: 1.2px solid var(--coffee-bean);
   border-radius: 10px;
@@ -545,6 +545,15 @@ body {
 .polaroid-caption {
   padding-top: 14px;
   text-align: center;
+}
+
+.polaroid-note {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 0.96rem;
+  line-height: 1.48;
+  color: var(--coffee-bean);
+  white-space: pre-line;
+  word-break: break-word;
 }
 
 .polaroid-title {
@@ -1033,7 +1042,7 @@ body {
 
 @media (max-width: 520px) {
   .polaroid-item {
-    width: min(250px, 82vw);
+    width: min(275px, 86vw);
   }
   .polaroid-item.align-left {
     margin-left: 4px;

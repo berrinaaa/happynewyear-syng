@@ -91,6 +91,14 @@ cemogaaaa dii tahunnn inii kitaaaaa semakinnnn akurrr yaaaa
 camaaa ipii terusssss yaaaaa cantikkuuuuu i loveee a lott andd lovee uu soo muchhhh🥺💕🫂`,
 };
 
+// ===== TAMPILKAN CAPTION POLAROID DI BAGIAN DEPAN =====
+polaroidItems.forEach((item) => {
+  const noteEl = item.querySelector(".polaroid-note");
+  if (noteEl) {
+    noteEl.textContent = item.dataset.note || "";
+  }
+});
+
 // ===== BACKGROUND MUSIC: FADE IN & FADE OUT =====
 function playBgMusicWithFadeIn(targetVolume = 0.45, durationMs = 4000) {
   if (!bgMusic) return;
