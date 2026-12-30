@@ -18,8 +18,6 @@ const polaroidModal = document.getElementById("polaroidModal");
 const modalBackdrop = document.getElementById("modalBackdrop");
 const modalCloseBtn = document.getElementById("modalCloseBtn");
 const modalImg = document.getElementById("modalImg");
-const modalTitle = document.getElementById("modalTitle");
-const modalDate = document.getElementById("modalDate");
 const modalNote = document.getElementById("modalNote");
 
 // Transisi Scene 2 -> Scene 3
@@ -30,11 +28,7 @@ const confettiLayer = document.getElementById("confettiLayer");
 const sceneThreeOverlay = document.getElementById("sceneThreeOverlay");
 const s3Salutation = document.getElementById("s3Salutation");
 const s3Divider = document.getElementById("s3Divider");
-const s3Para1 = document.getElementById("s3Para1");
-const s3Para2 = document.getElementById("s3Para2");
-const s3Para3 = document.getElementById("s3Para3");
-const s3SignatureWrap = document.getElementById("s3SignatureWrap");
-const s3Signature = document.getElementById("s3Signature");
+const s3BodyText = document.getElementById("s3BodyText");
 const readAgainBtn = document.getElementById("readAgainBtn");
 const s3ConfettiLayer = document.getElementById("s3ConfettiLayer");
 
@@ -44,18 +38,57 @@ let bgFadeInterval = null;
 
 let isOpening = false;
 let audioCtx = null;
-let typingRunId = 0;
 
 // ===== ISI SURAT SCENE 3 =====
 const FINAL_LETTER_CONTENT = {
-  salutation: "Happy New Year, My Favorite Person!",
-  para1:
-    "Terima kasih sudah hadir dan menemani perjalanan sepanjang tahun 2026 ini. Setiap langkah, cerita sederhana, dan tawa yang terbagi membuat tahun ini terasa jauh lebih hangat dan berarti.",
-  para2:
-    "Dari momen pertama yang manis sampai hari-hari paling spontan dan tak terduga, semua kenangan kecil itu selalu punya tempat istimewa. Terima kasih untuk hal-hal kecil, perhatian tulus, dan kesabaran yang selalu bikin nyaman.",
-  para3:
-    "Untuk tahun 2027, semoga selalu dipenuhi kesehatan, kebahagiaan, hal-hal baik, dan mimpi yang satu per satu terwujud. Mari kita buka lembaran baru ini dengan senyum dan cerita yang lebih indah lagi.",
-  signature: "Always yours",
+  salutation: "Happyyy Newww Yearrr Sayanggkkuuu!!!🤍🎊",
+  body: `ipii bawaaa sayangg kee 2027 yaa!
+sebelumnyaaa ipii mauuuu bilangggg terimakasii banyakkk yaaa sayangggg udaaaa bertahannn sampaiii sejauhhhh iniii
+sayanggggg maaacii banyakkk yaaa udaaaa hadirr dii iduppp ipiii
+ipii benarr benarrr bahagiaaa bisaaa kenall sayanggg,bisaaa punyaaa seseorangg sepertiii sayangggg diii hidupp ipiiii,ipiii endaaa tauuu gimanaaqa caranyaaana ngungkapinnn betapaaa bersyukurnyaaa ipiii karenaaa udaaa dipertemukannn camaaaa sayanggg,kehadirannn sayanggg berartiii buattt ipiii🥺🫂
+ipii benarrr benarrr terimakasii camaaa sayangg udaa jadii parttt terbaikk dii tahunnn inii maaacii karnaaa udaaa nerimaaaa ipii dann kekurangann ipiii ♡♡
+sayangggg maafinn ipiii yaaa kaloo selamaa iniii ipiii seringgg ngeselinnn sukaaa bikinnn sayanggg marahhh,bahkan sampaii bikinnn sayanggg capekkk,ipiii sadarrr ipiii masihhh banyakkk kurangnyaaa dannn masihhh harusss belajarrrr buattt lebihhhh ngertiiinnn sayanggggg. . . .
+maaaaff yaaa sayangg dii kehidupannn sayangg ketemuu nyaaaa camaa cewee yanggg kayaaaa ipii iniiii :c
+maaacii udaaaa sabarrr selamaaaa inii ngedepinn sikapp ipii yangg kayaaa ginii yaaa ipii bakall berusahaaaa jadii yangg terbaikk buatttt sayanggggg🫵🏻💗
+sayanggggg ipii sadarrr dann ipii akuinnnnn dannn iniii salahhh ipii 
+maaffinnn ipii yaaa dii tahunnn inii ipii bikinnn mentall sayangg downnnn garaaa garaaaa ipiii mungkinnnn hatii sayangggg terlukaaa dann sakitt hatii.
+sayanggg makasiiii yaaa udaaa jadii pacall ipiii?ipiii bahagiaaa bangett bisaaa kenall sayanggg dann ipii benarrr benarrr bersyukurrrr bangetttttt
+endaaa boleee tinggalinn ipii yaa sayanggkkuuu?ipii sayanggg bangettt camaaa sayangggg!!
+sayangggg ipiii benarrr beanarr mintaaa maaafff yaa maaaff kalooo selamaaaa inii ipii banyakkk kurangggg nyaaaa
+maaaaff ipii banyakk mauuuu
+maaaaff ipii seringg bikinnn sayanggg kesall atauu capeeee maaaaff jugaa kaloo ipiii orangnyaa ribettt pengennn dii perhatiinnn terusssss
+terimakasii udaaa sabarrr camaaa ipii dannn nenemninnn ipiii.
+maaacii banyakk udaaa ngasihhh kebahagiaaann,maaaafff
+sayangggg maaaffinnn ipii yaaa kalooo nunjukinnn rasaaa sayanggg ipii bedaaa darii yangg lainnn atauuu endaaa sesuaii harapannnn sayanggggg. . ☹️☹️
+maaaaff ipii kerasss kepalaa dannn ipii mintaaa maaaff nadaa bicaraa ipiii endaaa selembuttt ituuu :(
+maaaaff ipii susahhh dii aturrrrrr
+maaaaffinnn ipii yaaa sayangggg?
+maaaaaafff sayangggggg
+maaaaaff jugaaa ipii orangg nyaaa posesifff apaaa apaaaa dii cemburuinnnn hehehe ipii endaaa mauuuu berbagii samaaa siapapunnn ituuuu sayanggggg
+maaffinnn ipii yaaa sayangg kalooo ipii dikittt dikitt nangisss??mungkinn sayangg jugaa capee ngadepinn ipii yangg kayaa giniii
+maaaaff kalooo sayanggg ngerasaaa tahunnn iniii endaaa adill atauuu jahatt buattt sayanggg.
+endaaaa boleeee bosannnnn camaa ipii yaa dannn endaaa bolee kurangg kasii sayanggg nyaaa camaaaa ipii :(
+kalooo sayanggg bosannn camaa hubungann inii jangann udahannn kitaaa carii suasanaaa baruuu otteyyy?!
+ipii mintaaa maaaaff kaloo ipii seringg endaaa sadarrr bikinnn sayanggg capeee
+ipii mintaaa maaaaff untukk semuaa sikappp ipii yanggg nyakitinnn sayangggg
+terimakasiii sayanggg karnaa tetapp sabarrrr dann tetapp adaaa buatt ipii mseskipunnn ipii seringg salahhh
+terimakasiii udaaa bertahannn
+terimakasii udaaa mencintaii ipii sebegituuuu tulussss🥺🥺
+ipiii sangatttt sangattt amattttttt bersyukurrr punyaaa pacall kayaa sayangggg!ipiii bahagiaaa punyaaa pacalll sehebattt sayangggg dannn sekuattt sayanggggg
+i'mmm reallyyy luckyyy too havee
+sayangggg percayalahh camaa ipii
+ipii sayanggg bangettt camaa sayangggg
+lebihhh darii yangg bisaa ipii ungakapinnnn pokokknyaaa!!
+ipii endaaa akannn ninggalinnn sayanggg dalammm keadaann apapunnn ituuuuu
+ipii bakall berusahaa jadii seseorangggg yangggg bisaaaa sayangggg andalkannnn
+kaloooo adaaa apaaa apaaaaa ceritaa camaaa ipii yaaa sayangg?ipii selaluu adaaa diisinii buattt sayangggg
+tetappp jadii dirii sendirii yaaa?manjaaaa camaaa ipii okkayy?!endaaaa perluu jadii oranggg lainn yaa sayangggg
+endaaaa apaaa apaaa sayangggg mauuu ngambekkk,mooddyannn,prangattt prungutttt,ipii bakall hadapinnn smeuanyaaa sayanggg dann ipii bakall bikinnn sayangg ngerasaa baikkkk baikkk ajaaaa
+ipii sayanggg bangettttt camaaaa sayanggg,ipii bakall berusahaaa jadiii yangg terbaikkk buatttt,sayangggg!!
+maaacii udaaa nemeninnn ipii sampaii sekaranggg dannn ipiii harappp tahunn tahunnn berikuttnyaa kitaaa camaa camaaa terusss yaaaa sayangggg
+ipii disinii selaluu doainnn sayanggg yanggg terbaikkkkk ^.^
+cemogaaaa dii tahunnn inii kitaaaaa semakinnnn akurrr yaaaa 
+camaaa ipii terusssss yaaaaa cantikkuuuuu i loveee a lott andd lovee uu soo muchhhh🥺💕🫂`,
 };
 
 // ===== BACKGROUND MUSIC: FADE IN & FADE OUT =====
@@ -261,7 +294,7 @@ function playPolaroidCloseSound() {
   playSoftChime(523.25, now + 0.045, 0.3, 0.022);
 }
 
-// Scene 3 confetti chime (suara typewriter sudah dihapus)
+// Scene 3 confetti chime
 function playConfettiChimeSound() {
   if (!audioCtx) return;
   const now = audioCtx.currentTime;
@@ -334,7 +367,6 @@ heartSealBtn.addEventListener("click", () => {
     sceneTwoOverlay.classList.add("active");
     sceneTwoOverlay.setAttribute("aria-hidden", "false");
     drawPolaroidString();
-    // Putar lagu dengan efek fade-in saat masuk ke Scene 2 (Polaroid)
     playBgMusicWithFadeIn(0.45, 4000);
   }, 4700);
 });
@@ -383,8 +415,7 @@ function openPolaroidModal(item) {
 
   const img = item.querySelector("img");
   modalImg.src = img ? img.src : "";
-  modalImg.alt = item.dataset.title || "Memory";
-  modalTitle.textContent = item.dataset.title || "";
+  modalImg.alt = "Memory";
   modalNote.textContent = item.dataset.note || "";
 
   polaroidModal.classList.add("open");
@@ -443,45 +474,17 @@ function spawnConfetti(targetLayer, colors, total = 48) {
   }
 }
 
-// ===== SCENE 3: TYPEWRITER =====
+// ===== SCENE 3: LANGSUNG MUNCUL (TANPA TYPEWRITER) =====
 function resetFinalLetterText() {
   s3Salutation.textContent = "";
-  s3Para1.textContent = "";
-  s3Para2.textContent = "";
-  s3Para3.textContent = "";
-  s3Signature.textContent = "";
+  s3BodyText.textContent = "";
   s3Divider.classList.remove("show");
-  s3SignatureWrap.classList.remove("show");
-
-  [s3Salutation, s3Para1, s3Para2, s3Para3, s3Signature].forEach((el) => {
-    el.classList.remove("typing-cursor");
-  });
 }
 
-function typeText(element, text, speed, runId) {
-  return new Promise((resolve) => {
-    element.classList.add("typing-cursor");
-    let index = 0;
-
-    function step() {
-      if (runId !== typingRunId) {
-        element.classList.remove("typing-cursor");
-        resolve(false);
-        return;
-      }
-
-      if (index < text.length) {
-        element.textContent += text.charAt(index);
-        index += 1;
-        setTimeout(step, speed);
-      } else {
-        element.classList.remove("typing-cursor");
-        resolve(true);
-      }
-    }
-
-    step();
-  });
+function showFinalLetterInstantly() {
+  s3Salutation.textContent = FINAL_LETTER_CONTENT.salutation;
+  s3Divider.classList.add("show");
+  s3BodyText.textContent = FINAL_LETTER_CONTENT.body;
 }
 
 // ===== EFEK SUARA KERTAS UNTUK "READ AGAIN" =====
@@ -491,49 +494,13 @@ function playReadAgainPaperSound() {
   playSoftBreeze(1.1, 650, 1100, 0.025);
 }
 
-async function startFinalLetterTyping() {
-  typingRunId += 1;
-  const currentRun = typingRunId;
-  resetFinalLetterText();
-  s3ConfettiLayer.innerHTML = "";
-
-  const ok1 = await typeText(s3Salutation, FINAL_LETTER_CONTENT.salutation, 52, currentRun);
-  if (!ok1) return;
-
-  s3Divider.classList.add("show");
-  await new Promise((r) => setTimeout(r, 340));
-
-  const ok2 = await typeText(s3Para1, FINAL_LETTER_CONTENT.para1, 30, currentRun);
-  if (!ok2) return;
-  await new Promise((r) => setTimeout(r, 320));
-
-  const ok3 = await typeText(s3Para2, FINAL_LETTER_CONTENT.para2, 30, currentRun);
-  if (!ok3) return;
-  await new Promise((r) => setTimeout(r, 320));
-
-  const ok4 = await typeText(s3Para3, FINAL_LETTER_CONTENT.para3, 30, currentRun);
-  if (!ok4) return;
-  await new Promise((r) => setTimeout(r, 360));
-
-  s3SignatureWrap.classList.add("show");
-  const ok5 = await typeText(s3Signature, FINAL_LETTER_CONTENT.signature, 58, currentRun);
-  if (!ok5) return;
-
-  playConfettiChimeSound();
-  spawnConfetti(s3ConfettiLayer, ["#F7DAD9", "#FBF2C0", "#FFF8E7", "#6F4E37"], 56);
-}
-
-// ===== TOMBOL "READ AGAIN" -> LANGSUNG KE SCENE 1 (AMPLOP) TANPA GLIMPSE POLAROID =====
+// ===== TOMBOL "READ AGAIN" -> LANGSUNG KE SCENE 1 (AMPLOP) =====
 if (readAgainBtn) {
   readAgainBtn.addEventListener("click", () => {
     ensureAudio();
     playReadAgainPaperSound();
     stopBgMusicWithFadeOut(1500);
 
-    typingRunId += 1;
-
-    // 1. Sembunyikan Scene 2 (Polaroid) & kembalikan surat ke amplop SEKETIKA
-    //    saat Scene 3 masih menutupi layar, agar tidak sempat terlihat sama sekali
     sceneTwoOverlay.style.transition = "none";
     sceneTwoOverlay.classList.remove("active", "turning-page");
     sceneTwoOverlay.setAttribute("aria-hidden", "true");
@@ -555,12 +522,10 @@ if (readAgainBtn) {
     document.body.classList.remove("is-transitioning");
     envelopeFloat.classList.remove("paused");
 
-    // 2. Tutup Scene 3 secara perlahan (fade out langsung menampilkan amplop awal)
     sceneThreeOverlay.classList.remove("active");
     sceneThreeOverlay.setAttribute("aria-hidden", "true");
     s3ConfettiLayer.innerHTML = "";
 
-    // 3. Setelah Scene 3 selesai memudar, reset state Scene 3 & aktifkan kembali transisi Scene 2
     setTimeout(() => {
       sceneThreeOverlay.classList.remove("letter-popped", "letter-unfolded");
       resetFinalLetterText();
@@ -579,6 +544,9 @@ if (turnPageBtn) {
     playPaperSlideSound();
     spawnConfetti(confettiLayer, ["#F7DAD9", "#FFD0CD", "#FBF2C0", "#6F4E37"], 48);
 
+    // Isi teks lebih awal agar saat lipatan terbuka, semua kalimat langsung terlihat
+    showFinalLetterInstantly();
+
     setTimeout(() => {
       sceneThreeOverlay.classList.add("active");
       sceneThreeOverlay.setAttribute("aria-hidden", "false");
@@ -595,7 +563,8 @@ if (turnPageBtn) {
     }, 3050);
 
     setTimeout(() => {
-      startFinalLetterTyping();
-    }, 4350);
+      playConfettiChimeSound();
+      spawnConfetti(s3ConfettiLayer, ["#F7DAD9", "#FBF2C0", "#FFF8E7", "#6F4E37"], 56);
+    }, 3650);
   });
 }
