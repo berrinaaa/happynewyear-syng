@@ -41,54 +41,43 @@ let audioCtx = null;
 
 // ===== ISI SURAT SCENE 3 =====
 const FINAL_LETTER_CONTENT = {
-  salutation: "Happyyy Newww Yearrr Sayanggkkuuu!!!🤍🎊",
-  body: `ipii bawaaa sayangg kee 2027 yaa!
-sebelumnyaaa ipii mauuuu bilangggg terimakasii banyakkk yaaa sayangggg udaaaa bertahannn sampaiii sejauhhhh iniii
-sayanggggg maaacii banyakkk yaaa udaaaa hadirr dii iduppp ipiii
-ipii benarr benarrr bahagiaaa bisaaa kenall sayanggg,bisaaa punyaaa seseorangg sepertiii sayangggg diii hidupp ipiiii,ipiii endaaa tauuu gimanaaqa caranyaaana ngungkapinnn betapaaa bersyukurnyaaa ipiii karenaaa udaaa dipertemukannn camaaaa sayanggg,kehadirannn sayanggg berartiii buattt ipiii🥺🫂
-ipii benarrr benarrr terimakasii camaaa sayangg udaa jadii parttt terbaikk dii tahunnn inii maaacii karnaaa udaaa nerimaaaa ipii dann kekurangann ipiii ♡♡
-sayangggg maafinn ipiii yaaa kaloo selamaa iniii ipiii seringgg ngeselinnn sukaaa bikinnn sayanggg marahhh,bahkan sampaii bikinnn sayanggg capekkk,ipiii sadarrr ipiii masihhh banyakkk kurangnyaaa dannn masihhh harusss belajarrrr buattt lebihhhh ngertiiinnn sayanggggg. . . .
-maaaaff yaaa sayangg dii kehidupannn sayangg ketemuu nyaaaa camaa cewee yanggg kayaaaa ipii iniiii :c
-maaacii udaaaa sabarrr selamaaaa inii ngedepinn sikapp ipii yangg kayaaa ginii yaaa ipii bakall berusahaaaa jadii yangg terbaikk buatttt sayanggggg🫵🏻💗
-sayanggggg ipii sadarrr dann ipii akuinnnnn dannn iniii salahhh ipii 
-maaffinnn ipii yaaa dii tahunnn inii ipii bikinnn mentall sayangg downnnn garaaa garaaaa ipiii mungkinnnn hatii sayangggg terlukaaa dann sakitt hatii.
-sayanggg makasiiii yaaa udaaa jadii pacall ipiii?ipiii bahagiaaa bangett bisaaa kenall sayanggg dann ipii benarrr benarrr bersyukurrrr bangetttttt
-endaaa boleee tinggalinn ipii yaa sayanggkkuuu?ipii sayanggg bangettt camaaa sayangggg!!
-sayangggg ipiii benarrr beanarr mintaaa maaafff yaa maaaff kalooo selamaaaa inii ipii banyakkk kurangggg nyaaaa
-maaaaff ipii banyakk mauuuu
-maaaaff ipii seringg bikinnn sayanggg kesall atauu capeeee maaaaff jugaa kaloo ipiii orangnyaa ribettt pengennn dii perhatiinnn terusssss
-terimakasii udaaa sabarrr camaaa ipii dannn nenemninnn ipiii.
-maaacii banyakk udaaa ngasihhh kebahagiaaann,maaaafff
-sayangggg maaaffinnn ipii yaaa kalooo nunjukinnn rasaaa sayanggg ipii bedaaa darii yangg lainnn atauuu endaaa sesuaii harapannnn sayanggggg. . ☹️☹️
-maaaaff ipii kerasss kepalaa dannn ipii mintaaa maaaff nadaa bicaraa ipiii endaaa selembuttt ituuu :(
-maaaaff ipii susahhh dii aturrrrrr
-maaaaffinnn ipii yaaa sayangggg?
-maaaaaafff sayangggggg
-maaaaaff jugaaa ipii orangg nyaaa posesifff apaaa apaaaa dii cemburuinnnn hehehe ipii endaaa mauuuu berbagii samaaa siapapunnn ituuuu sayanggggg
-maaffinnn ipii yaaa sayangg kalooo ipii dikittt dikitt nangisss??mungkinn sayangg jugaa capee ngadepinn ipii yangg kayaa giniii
-maaaaff kalooo sayanggg ngerasaaa tahunnn iniii endaaa adill atauuu jahatt buattt sayanggg.
-endaaaa boleeee bosannnnn camaa ipii yaa dannn endaaa bolee kurangg kasii sayanggg nyaaa camaaaa ipii :(
-kalooo sayanggg bosannn camaa hubungann inii jangann udahannn kitaaa carii suasanaaa baruuu otteyyy?!
-ipii mintaaa maaaaff kaloo ipii seringg endaaa sadarrr bikinnn sayanggg capeee
-ipii mintaaa maaaaff untukk semuaa sikappp ipii yanggg nyakitinnn sayangggg
-terimakasiii sayanggg karnaa tetapp sabarrrr dann tetapp adaaa buatt ipii mseskipunnn ipii seringg salahhh
-terimakasiii udaaa bertahannn
-terimakasii udaaa mencintaii ipii sebegituuuu tulussss🥺🥺
-ipiii sangatttt sangattt amattttttt bersyukurrr punyaaa pacall kayaa sayangggg!ipiii bahagiaaa punyaaa pacalll sehebattt sayangggg dannn sekuattt sayanggggg
-i'mmm reallyyy luckyyy too havee
-sayangggg percayalahh camaa ipii
-ipii sayanggg bangettt camaa sayangggg
-lebihhh darii yangg bisaa ipii ungakapinnnn pokokknyaaa!!
-ipii endaaa akannn ninggalinnn sayanggg dalammm keadaann apapunnn ituuuuu
-ipii bakall berusahaa jadii seseorangggg yangggg bisaaaa sayangggg andalkannnn
-kaloooo adaaa apaaa apaaaaa ceritaa camaaa ipii yaaa sayangg?ipii selaluu adaaa diisinii buattt sayangggg
-tetappp jadii dirii sendirii yaaa?manjaaaa camaaa ipii okkayy?!endaaaa perluu jadii oranggg lainn yaa sayangggg
-endaaaa apaaa apaaa sayangggg mauuu ngambekkk,mooddyannn,prangattt prungutttt,ipii bakall hadapinnn smeuanyaaa sayanggg dann ipii bakall bikinnn sayangg ngerasaa baikkkk baikkk ajaaaa
-ipii sayanggg bangettttt camaaaa sayanggg,ipii bakall berusahaaa jadiii yangg terbaikkk buatttt,sayangggg!!
-maaacii udaaa nemeninnn ipii sampaii sekaranggg dannn ipiii harappp tahunn tahunnn berikuttnyaa kitaaa camaa camaaa terusss yaaaa sayangggg
-ipii disinii selaluu doainnn sayanggg yanggg terbaikkkkk ^.^
-cemogaaaa dii tahunnn inii kitaaaaa semakinnnn akurrr yaaaa 
-camaaa ipii terusssss yaaaaa cantikkuuuuu i loveee a lott andd lovee uu soo muchhhh🥺💕🫂`,
+  salutation: "DUARRRRRRR!!\nHAPPYY NEWW YEARR SAYANGGG🤍🎊",
+  body: `haiii cintaaa pertamakkuu izininnn ipii bawaa sayangg kee 2027 yaaa ^.^
+ipiii masihhh endaaa nyangkaaa kitaaa bisaaa bertahannn sampaiii saatt iniii.
+ipii benarrr benarrr benarrr BAHAGIAAA bangettt karnaaaaa ipii masii barenggg sayangggg!!!💗🥺
+cemogaaa dii taunnnn taunn berinkutnyaa kitaaa camaa camaa terussss yaaa sayanggkkuuu >.<
+sebelumnyaa ipii mauu bilangg terimakasiii banyakkk yaa sayanggg udaaaa bertahannn sampaiiii sejauhhh iniii terimakasiii karnaaaa udaaa jadii bagiannn harii hariii ipii dann terimakasiii banyakkk udaaaa ngasihh banyakkk kebahagiaaann dannn terimakasiii udaaaa selaluuu mengusahakannn ipii dannn selaluu berusahaa bikinnn ipii bahagiaaaa!!!
+ipii sayangggg bangett camaaa sayanggg yangg mungkinnn endaaaa bisaa dii deskripsikann!!💕🫂
+terimakasiii karnaaa udaaaa jadii parttt terbaikkk dii taunnn inii yaa sayanggggg :D
+terimakasiii banyakkk udaaa nerimaaaa ipii dannn segalaaa kekurangannnn ipii
+maaaaffinnn ipii yaaa sayanggg selamaaa inii ipii ngeselinnnn
+sukaaaa marahhh bahkannn bikinnnn sayanggg capekkkk sampaii downn :(
+maaaaaff yaaa sayangg atasss semuaaa rasaaa kecewaaa dann rasaaa sayanggg yangg sayanggg rasainnnn karnaaa ipiii
+maaffinnn ipii yaa sayangg kalooo ipii endaaa selembutt perempuannn lainnn dann ipii kerasss kepalaaa susahh dibilanginnn dann gampangg cemburuu bahkann banyakk mauuu
+maaaff jugaaa yaaa sayanggg kalooo ipii dikitt dikitt nangisss mungkinnn sayanggg capeee ngadepinnn ipii yangg kayaaa ginii
+ipii masiii belajarr buatt lebihh dewasaaa lagii yaaa sayanggg🙁
+maaaaff nadaaa bicaraa ipii tinggiii dannn endaaaa selembutt wanitaaaa lainnn dann jugaaa susahhhh dii aturrrrrr
+maaaffinnn ipii yaaa sayangggg
+maaaff kaloo taunnn inii sayanggg ngerasaaa endaaa adill bahkannn jahattt yaaaa?tapii ipii selaluuu berushaaaa buattt jadii seseorangg yangg bisaa sayangggg adalkann :3
+maaaaff yaaa sayangggg kaloo caraaa ipii memperlakukannn sayanggg belumm cukupp baikkk atauuu endaaa sesuaii harapannn sayanggggg🥺🙆🏻‍♀️
+maaaaff yaaa sayangyg kalooo ipii gilaaa komunikasii dannn ipii terlaluu banyakk nuntutt sayanggg :(
+sayanggg endaaa apaaaa apaaa kitaaaa segenderr jugaa yaa!!
+endaaa boleeee ngerasaa hubungannn inii salahh atauu anehhh okkayyy?!
+ipii tauuuu suatuuu saatt nantii sayanggg bakall ninggalinnn ipii dannn milihh orangg lainn tapii izininnn ipii nemeninn sayanggg sampaiii waktuuu ituu tibaaa yaa :c
+dannn sayangg terimakasii karnaaaa udaaa jadii pacall ipii yaa
+ipii bahagiaaa bangettttt dannn ipii benarrrr benarrr bersyukurrr pynyaaaa sayangggg smotimess ipii masihhh endaaa nyangkaaa punyaaa seseorangg yangg begituu berartii buattt ipiii💗🫶🏻
+kalooo adaaaa apaa apaaa ceritaaa yaaa sayanggkkuu endaaa boleeee dii pendammm sendiriann!!ipii selaluuu adaa buatttt sayanggg
+sayangggg tetappp jadii dirii sendirii yaa tetappp jadii sayangg yangg sukaaa manjaaa,mooodyannn,marahhh,ngambekkkdann segalaa hall yanggg bikinnn sayangg ngerasaa jadiii dirii sendirii okkayyy?!!
+terimakasiii yaa sayanggg udaaaa sabarrrr ngadepinnn sifatt ipii yanggg kayaaa giniii dann terimakasiii udaaaa nemeninnn ipii sampaiii saattt iniii >.<
+meskipunnn ipiii seringgg buatt salahhhh makasii banyakk karnaaa tetapp adaa nemeninnn ipiin diisniii
+terimakasii sayanggg udaaa ngasihhh kebahagiaaann dannn kasihhh sayangg yangg begituu berartii buatttt ipiii 
+terimakasii banyakk karnaaa udaaa jadii bagiannn ceritaaa dii idupp ipii
+terimakasiii udaaa memperlakukannn ipii dengann baikkkkk
+HAPPYYY NEWW YEARR MY FAVORITEE PERSONNN🤍🤍
+ipii berharappp semogaa taunnn inii kitaaaa semakinn akurrr yaaa dannn banyakkk tenangg nyaaa cemogaaa taunnn beritkuttnyaa kitaaaa camaa camaa terussss!!
+ipiii sayanggg bangettt camaaa sayanggg lebihh darii yangg bisaaa ipii ungkinnnn thankk uu forr beingg parttt off my lifeee sayangggg :D
+endaaa boleee pernaaa raguuu camaa ipii yaaa sayanggg percayaaa laa ipii sayanggg bangettt samaaa sayangggg
+camaaaa ipii terussss yaa cantikkuuu i loveeyouuu celamattt tahunn baruu my kekasihhhh💕🫂🌎`,
 };
 
 // ===== TAMPILKAN CAPTION POLAROID DI BAGIAN DEPAN =====
